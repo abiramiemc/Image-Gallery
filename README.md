@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React Image Gallery
 
 A responsive React image gallery demonstrating:
@@ -25,3 +26,6 @@ A responsive React image gallery demonstrating:
 ## Add another image
 
 Open `src/components/ImageGallery.jsx` and add another object inside the `images` array. Give it a unique `id`, an image URL, a title, and a description. The new card will appear automatically; no JSX changes are needed.
+=======
+# Image-Gallery
+>>>>>>> 74f821f327fad1e309c70239fbb7471a24506e36
